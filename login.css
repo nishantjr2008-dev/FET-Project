@@ -1,0 +1,58 @@
+body{
+    background: linear-gradient(135deg, hsl(263, 68%, 73%), #a6c3ee);
+    min-height: 100vh;
+    font-family: 'Times New Roman', Times; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+span{
+    color: hsla(0, 93%, 56%, 0.89);
+}
+
+.container{
+    background: hsla(0, 0%, 100%, 0.25);
+    border-radius: 40px;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container h1{
+    color: blue;
+    text-align: center;
+}
+.box input{
+    border: none;
+    outline: none;
+    width: 100%;
+    background: hsla(0, 0%, 100%, 0.733);
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+button{
+    padding: 10px;
+    width: 105%;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+}
+p{
+    text-align: center;
+    color: grey;
+}
+.para{
+    text-align: center;
+    color: grey
+}
+p{
+    color: black;
+}
+p a{
+    text-align: center;
+    color: rgb(57, 74, 226);
+}

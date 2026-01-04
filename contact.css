@@ -1,0 +1,74 @@
+body{
+    background: linear-gradient(135deg, hsl(263, 68%, 73%), #a6c3ee);
+    min-height: 100vh;
+    animation: grow 0.9s ease-in-out;
+}
+@keyframes grow{
+    50%{
+        opacity: 0;
+        transform: translate(30px, 60px);
+    }
+    50%{
+        opacity: 1;
+        transform: translate(30px, 60px);
+    }
+}
+button{
+    padding: 10px 15px;
+    color: white;
+    background-color: rgb(44, 44, 238);
+    border: none;
+    border-radius: 10px;
+}
+.hero{
+    border: none;
+    text-align: center;
+    border-radius: 20px;
+    max-width: 700px;
+    padding: 10px;
+    background: hsla(0, 0%, 100%, 0.404);
+    backdrop-filter: blur(20px);
+}
+.support{
+    background: hsla(0, 0%, 100%, 0.404);
+    border-radius: 20px;
+    margin: 20px;
+    width: 350px;
+    margin-top: 50px;
+    padding: 30px
+}
+.info{
+    background: hsla(0, 0%, 100%, 0.404);
+    border-radius: 20px;
+    margin: 20px;
+    margin-top: 50px;
+    padding: 30px;
+}
+.info input, .info textarea{
+    background: hsla(0, 0%, 100%, 0.678);
+    border: none;
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    outline: none;
+    font-size: 14px;
+}
+.info button{
+    background: hsla(0, 0%, 100%, 0.678);
+    border: none;
+    border-radius: 10px;
+    width: 340px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+.container{
+    
+    display: flex;
+    justify-content: center;
+    
+}
+
+
